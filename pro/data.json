@@ -1,137 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "jobs": [
-  {
-   "t": "Software Development Engineer I",
-   "co": "Amazon",
-   "loc": "Bengaluru, Hyderabad, Chennai",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-11",
-   "last": "2026-11-30",
-   "url": "https://www.amazon.jobs/en/",
-   "src": 0,
-   "sal": "",
-   "batch": "2025–2026",
-   "note": "Listed as an off-campus drive open 3–30 Nov."
-  },
-  {
-   "t": "Software Engineer Trainee",
-   "co": "Cisco",
-   "loc": "Bengaluru",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://jobs.cisco.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "2026",
-   "note": ""
-  },
-  {
-   "t": "GenC Off-Campus Drive (Programmer Analyst Trainee)",
-   "co": "Cognizant",
-   "loc": "Pan India",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core",
-    "mca",
-    "sci"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    0
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://careers.cognizant.com/in/en",
-   "src": 0,
-   "sal": "",
-   "batch": "2025–2026",
-   "note": ""
-  },
-  {
-   "t": "Systems Engineer",
-   "co": "Infosys EdgeVerve",
-   "loc": "Bengaluru + 4 cities",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.edgeverve.com/careers/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Analyst",
-   "co": "HCLTech",
-   "loc": "Bengaluru, Noida, Pune, Chennai, Lucknow",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "it",
-    "support"
-   ],
-   "exp": [
-    0,
-    3
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.hcltech.com/careers",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
   {
    "t": "Analyst – Generative AI",
    "co": "HCLTech",
@@ -488,29 +357,6 @@
    "note": ""
   },
   {
-   "t": "Analyst",
-   "co": "KPMG",
-   "loc": "Gurugram",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "consult"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-23",
-   "last": "2026-11-30",
-   "url": "https://kpmg.com/in/en/careers.html",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
    "t": "Associate Consultant – ServiceNow",
    "co": "KPMG Global Services",
    "loc": "Bengaluru",
@@ -537,55 +383,6 @@
    "note": ""
   },
   {
-   "t": "Analyst",
-   "co": "EY",
-   "loc": "Bengaluru",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "consult"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://careers.ey.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Software Engineer / Associate Technical Support Engineer",
-   "co": "Salesforce",
-   "loc": "Hyderabad",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it",
-    "support"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-16",
-   "last": "2026-11-30",
-   "url": "https://careers.salesforce.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
    "t": "Systems Engineering Associate",
    "co": "Salesforce",
    "loc": "Hyderabad",
@@ -605,136 +402,6 @@
    "posted": "2026-11-16",
    "last": "",
    "url": "https://careers.salesforce.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Associate Software Engineer",
-   "co": "Sandisk",
-   "loc": "Bengaluru",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://jobs.sandisk.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Junior Software Developer",
-   "co": "Infineon",
-   "loc": "Bengaluru",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.infineon.com/careers",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Engineer – Software Test & Release",
-   "co": "Sasken",
-   "loc": "Bengaluru",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.sasken.com/careers",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Associate Software Engineer",
-   "co": "Heizen",
-   "loc": "Hyderabad",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://joinsaarthi.com/drives/2e66ad8b-524b-496a-b3d0-5791055fb1bc",
-   "src": 1,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Multiple roles (freshers)",
-   "co": "Zycus",
-   "loc": "Bengaluru",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core",
-    "mca",
-    "mba"
-   ],
-   "s": [
-    "it",
-    "sales"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.zycus.com/careers",
    "src": 0,
    "sal": "",
    "batch": "",
@@ -1172,59 +839,6 @@
    "note": ""
   },
   {
-   "t": "Desktop / Technical Support Engineer",
-   "co": "ITC Infotech",
-   "loc": "Kolkata",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core",
-    "mca"
-   ],
-   "s": [
-    "support"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.itcinfotech.com/careers/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Jr Engineer – Cybersecurity Operations",
-   "co": "Tata Communications",
-   "loc": "Chennai",
-   "q": [
-    "cse",
-    "ece",
-    "mca"
-   ],
-   "s": [
-    "it"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.tatacommunications.com/careers/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
    "t": "Generative AI Engineer (Freshers)",
    "co": "Digitals AI",
    "loc": "Hyderabad",
@@ -1459,53 +1073,6 @@
    "note": ""
   },
   {
-   "t": "Analyst",
-   "co": "Societe Generale",
-   "loc": "Chennai",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "finance"
-   ],
-   "exp": [
-    0,
-    1
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://careers.societegenerale.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Assistant Manager – Business Finance",
-   "co": "Meesho",
-   "loc": "Bengaluru",
-   "q": [
-    "mba",
-    "com"
-   ],
-   "s": [
-    "finance"
-   ],
-   "exp": [
-    1,
-    4
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.meesho.io/careers",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
    "t": "Junior Data Associate",
    "co": "MediaRadar",
    "loc": "Kolkata",
@@ -1649,34 +1216,6 @@
    "note": ""
   },
   {
-   "t": "Graduate Engineering Trainee / Associate Engineer",
-   "co": "L&T Technology Services",
-   "loc": "Pan India",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core"
-   ],
-   "s": [
-    "core",
-    "it"
-   ],
-   "exp": [
-    0,
-    0
-   ],
-   "kind": "job",
-   "posted": "2026-11-06",
-   "last": "2026-11-30",
-   "url": "https://www.ltts.com/careers",
-   "src": 0,
-   "sal": "",
-   "batch": "2026",
-   "note": "Apply through the Superset portal."
-  },
-  {
    "t": "Associate (freshers)",
    "co": "Larsen & Toubro",
    "loc": "Pan India",
@@ -1780,33 +1319,6 @@
    "note": ""
   },
   {
-   "t": "Graduate Apprentice Trainee",
-   "co": "Volvo",
-   "loc": "Hosakote (Bengaluru)",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core"
-   ],
-   "s": [
-    "core"
-   ],
-   "exp": [
-    0,
-    0
-   ],
-   "kind": "apprentice",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.volvogroup.com/en/careers.html",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
    "t": "Field Specialist I – WLE",
    "co": "Baker Hughes",
    "loc": "Taloja (Raigad)",
@@ -1881,34 +1393,6 @@
    "sal": "",
    "batch": "",
    "note": "Diploma holders."
-  },
-  {
-   "t": "Apprentice",
-   "co": "Itron",
-   "loc": "Bengaluru",
-   "q": [
-    "cse",
-    "ece",
-    "mech",
-    "civil",
-    "core"
-   ],
-   "s": [
-    "core",
-    "it"
-   ],
-   "exp": [
-    0,
-    0
-   ],
-   "kind": "apprentice",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://careers.itron.com/",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
   },
   {
    "t": "CAD / Design Support Apprenticeship (12 months)",
@@ -2005,29 +1489,6 @@
    "posted": "2026-11-20",
    "last": "",
    "url": "https://piramalpharma.wd102.myworkdayjobs.com/PIRAMAL_EXTERNAL_CAREERS/job/Uttar-Pradesh/Area-Sales-Officer_R00004745",
-   "src": 0,
-   "sal": "",
-   "batch": "",
-   "note": ""
-  },
-  {
-   "t": "Associate / Sr. Associate",
-   "co": "Sutherland",
-   "loc": "Chennai",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "support"
-   ],
-   "exp": [
-    0,
-    2
-   ],
-   "kind": "job",
-   "posted": "2026-11-03",
-   "last": "2026-11-30",
-   "url": "https://www.sutherlandglobal.com/careers",
    "src": 0,
    "sal": "",
    "batch": "",
@@ -6391,6 +5852,1453 @@
    "posted": "2026-11-29",
    "last": "",
    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/277350",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Creative Content & AI Intern",
+   "co": "Vulcury",
+   "loc": "Remote",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://vulcury.zohorecruit.com/jobs/Careers/654182000004846264",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Engineer",
+   "co": "Akamai",
+   "loc": "India (work from home allowed)",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4658",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Geopolitical Risk Analyst",
+   "co": "MAX Security Solutions",
+   "loc": "Remote",
+   "q": [
+    "com",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "consult",
+    "finance",
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://www.comeet.com/jobs/max_security/2B.004/junior-geo-political-risk-analyst/AD.F64",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Customer Support Rep – US Night Shift (Part-time)",
+   "co": "Cypress Global Services",
+   "loc": "Mumbai",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/CypressGlobalServicesInc/744000163928950-customer-support-rep-csr-us-night-shift-work-from-home",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Pipeline Engineer",
+   "co": "McDermott",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26005501",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Assistant Engineer – Field Service (Thermal)",
+   "co": "Vertiv",
+   "loc": "Hyderabad",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286682",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Bachelors Hardware Engineering (ECE)",
+   "co": "Honeywell",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161643",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Bachelors Hardware Engineering (ECE)",
+   "co": "Honeywell",
+   "loc": "Hyderabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161644",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Bachelors Software Engineering",
+   "co": "Honeywell",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/161703",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Architecture Intern – PDS Projects",
+   "co": "JLL",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Mumbai-MH/Intern----PDS--Projects_REQ549336",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Talent Acquisition Intern",
+   "co": "Voy",
+   "loc": "Delhi",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/voy/jobs/5054402101",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Founder’s Office Intern (People & HR)",
+   "co": "Voy",
+   "loc": "Delhi",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/voy/jobs/5054408101",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Inside Sales Intern",
+   "co": "Zolve",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "mba"
+   ],
+   "s": [
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://zolve.freshteam.com/jobs/pQDQeU2fuxyh",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Production",
+   "co": "Piramal Pharma",
+   "loc": "Pithampur (Madhya Pradesh)",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech",
+    "pharm",
+    "sci"
+   ],
+   "s": [
+    "core",
+    "health"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://piramalpharma.wd102.myworkdayjobs.com/PIRAMAL_EXTERNAL_CAREERS/job/PiathampurMP/Apprentice---Production_R00005322",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Management Trainee – Risk Analyst",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Mumbai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277579",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Team Member – MIS (Working Capital)",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Mumbai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277555",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Team Member – BIU & Lease Management",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Mumbai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277548",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Team Member – Transaction Screening",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Mumbai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277701",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "811 CEC Officer – Inbound",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Noida",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277696",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Gwalior",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277599",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Jaipur",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277560",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Kota",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277584",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Madurai",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/277539",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Bhopal",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/277592",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Hyderabad",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/277705",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Relationship Officer – Kotak 811",
+   "co": "Kotak Mahindra Bank",
+   "loc": "Mumbai",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/277580",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Analyst – Digital Crime Prevention Cell",
+   "co": "CSB Bank",
+   "loc": "Thiruvananthapuram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSB/job/1135622",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Business Development Executive – Gold Loan",
+   "co": "CSB Bank",
+   "loc": "Kanpur",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSB/job/1136532",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Voice Customer Service",
+   "co": "EXL",
+   "loc": "Noida",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23226",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Front Office Associate",
+   "co": "Marriott",
+   "loc": "Tamil Nadu",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26155807",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Front Office Associate",
+   "co": "Marriott",
+   "loc": "Kolkata",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26155826",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Front Office Associate",
+   "co": "Marriott",
+   "loc": "Mahabaleshwar (Maharashtra)",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26155831",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Reservation Associate",
+   "co": "Marriott",
+   "loc": "India",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155837",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Data Analyst",
+   "co": "Sagility",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "consult",
+    "data"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://sagility.wd1.myworkdayjobs.com/sagility_careers_ind/job/Bangalore/Associate-Data-Analyst_REQ-020299-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Associate – IT Admin",
+   "co": "Skyroot Aerospace",
+   "loc": "Hyderabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://skyroot.zohorecruit.in/jobs/Careers/64470000019009311",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Mechanical Design Engineer I",
+   "co": "Honeywell",
+   "loc": "Gurugram",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core",
+    "design"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163168",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Desktop Support Engineer",
+   "co": "Digitide",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it",
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/273139",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "IT Executive – ibis Thane",
+   "co": "Accor",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/AccorHotel/744000164264239-it-executive-ibis-thane",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Bachelors AI",
+   "co": "Honeywell",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161771",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Bachelors User Experience Design",
+   "co": "Honeywell",
+   "loc": "Bengaluru",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "design"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx/job/162363",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Software Testing & Diagnostics (2027)",
+   "co": "Rolls-Royce",
+   "loc": "Pune",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Software-Testing---Diagnostic--2027_JR6164136-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Digital & Automation",
+   "co": "Rolls-Royce",
+   "loc": "Pune",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Digital---Automation_JR6163198",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Engineering Sales & Project Management",
+   "co": "Rolls-Royce",
+   "loc": "Pune",
+   "q": [
+    "any",
+    "mba"
+   ],
+   "s": [
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Engineering-Sates---Project-Management_JR6163336",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Product Designer",
+   "co": "Teachmint",
+   "loc": "Bengaluru",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "design"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://teachmint.keka.com/careers/jobdetails/148732",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Finance",
+   "co": "Eaton",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://eaton.eightfold.ai/careers/job/687240559094?domain=eaton.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Engineering",
+   "co": "Marriott",
+   "loc": "Bhopal",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26156144",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Bachelors Software Engineering",
+   "co": "Honeywell",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/161711",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Team Member – Customer Service (Voice)",
+   "co": "Alight Solutions",
+   "loc": "Gurugram",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://alight.wd504.myworkdayjobs.com/careers/job/IN-HR-Gurgaon-US-Holidays-DLF-Cyber-Greens/Team-Member---Customer-Service_R-38563-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Process Associate",
+   "co": "First American",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Telangana-Hyderabad/Process-Associate_R059233",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Accounting Services Associate I",
+   "co": "Conduent",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27503",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Sales Associate – In Stock Management",
+   "co": "Amazon",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "mba"
+   ],
+   "s": [
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://www.amazon.jobs/en/jobs/10616259",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Trainee – Special Programs",
+   "co": "St. Regis Hotels & Resorts",
+   "loc": "Indore",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26156130",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate 1 – KDNI (Accounting & Finance)",
+   "co": "KPMG Global Services",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052029",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Front Office Associate",
+   "co": "Marriott",
+   "loc": "Goa",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26156087",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Front Office Associate",
+   "co": "Marriott",
+   "loc": "Bengaluru",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26156224",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Guest Services Associate – Front Office",
+   "co": "Marriott",
+   "loc": "Kochi",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-01",
+   "last": "",
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26156276",
    "src": 0,
    "sal": "",
    "batch": "",
