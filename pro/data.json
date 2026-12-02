@@ -7760,6 +7760,428 @@
    "batch": "",
    "note": "",
    "auto": 1
+  },
+  {
+   "t": "Wealth Accountant (ACCA) – Walk-in Drive",
+   "co": "Eton Solutions",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4496297362",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Audit Coordinator",
+   "co": "Olive Crypto Systems",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://olivecrypto.keka.com/careers/jobdetails/98691",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Management Trainee – Chartered Accountant (Manufacturing)",
+   "co": "Zeeco",
+   "loc": "Mumbai",
+   "q": [
+    "civil",
+    "com",
+    "core",
+    "ece",
+    "mba",
+    "mech"
+   ],
+   "s": [
+    "core",
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://jobs.lever.co/zeeco/a3a549e6-9c58-4dac-beba-3d34594de473",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Engineer 1",
+   "co": "JLL",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bengaluru-KA/Software-Engineer-2_REQ524024-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Service Desk Engineer L1",
+   "co": "NTT",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Mumbai-India/Service-Desk-L1_R-153143",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Rail Track Design (Civil Engineering)",
+   "co": "AtkinsRéalis",
+   "loc": "Bengaluru",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core",
+    "design"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/INGurgaonDLF-Cyber-City/Apprentice_R-172755-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – R&D Analytical (M.Sc Chemistry)",
+   "co": "Piramal Pharma",
+   "loc": "Mumbai",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech",
+    "pharm",
+    "sci"
+   ],
+   "s": [
+    "core",
+    "health"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://piramalpharma.wd102.myworkdayjobs.com/PIRAMAL_EXTERNAL_CAREERS/job/Rabale-MH/Apprentice_R00005167",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Domestic Payments (NATS 2026–27)",
+   "co": "Deutsche Bank",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Apprentice-Hiring-for-2026--2027_R0448345",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – People and Culture (HR)",
+   "co": "Kidvento Education",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://kidvento.keka.com/careers/jobdetails/172346",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate, Operations",
+   "co": "S&P Global",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Bengaluru-Karnataka/Associate--Operations_332558-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Record to Report Ops New Associate",
+   "co": "Accenture",
+   "loc": "Chennai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chennai/Record-to-Report-Ops-New-Associate_AIOC-S01676584-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Procurement Operations New Associate",
+   "co": "Accenture",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Procurement-Operations-New-Associate_AIOC-S01676475-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Procurement Practice New Associate",
+   "co": "Accenture",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Procurement-Practice-New-Associate_AIOC-S01676590-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate – Business Analyst",
+   "co": "EXL",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20016",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Brand & Marketing Analyst",
+   "co": "AtkinsRéalis",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "sales"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/AtkinsRalis---Corporate-Office-Bangalore/Brand---Marketing-Analyst_R-171136-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Management Trainee",
+   "co": "Cushman & Wakefield",
+   "loc": "Hyderabad",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-02",
+   "last": "",
+   "url": "https://cw.wd1.myworkdayjobs.com/External/job/Hyderabad-India/Management-Trainee_R342708",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
   }
  ],
  "calendar": [
