@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -7763,18 +7763,6 @@
   }
  ],
  "calendar": [
-  {
-   "t": "TCS NQT (November cycle) – online test",
-   "type": "exam",
-   "start": "2026-11-24",
-   "url": "https://www.tcsion.com/hub/national-qualifier-test/",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "it"
-   ]
-  },
   {
    "t": "Off-campus drive windows close (Amazon, Cisco, Cognizant GenC, EY, KPMG, Salesforce & others)",
    "type": "deadline",
