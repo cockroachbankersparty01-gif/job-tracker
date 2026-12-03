@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -8177,6 +8177,399 @@
    "posted": "2026-12-02",
    "last": "",
    "url": "https://cw.wd1.myworkdayjobs.com/External/job/Hyderabad-India/Management-Trainee_R342708",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Analyst – Accounting",
+   "co": "EXL",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23032",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Accounts Receivable",
+   "co": "EXL",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22505",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Operations",
+   "co": "EXL",
+   "loc": "Maharashtra",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23270",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Transfer Pricing (US) – Associate 1",
+   "co": "KPMG Global Services",
+   "loc": "Kolkata",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052552",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Software Test Engineer",
+   "co": "UniAthena",
+   "loc": "Pune",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://uniathena.keka.com/careers/jobdetails/98891",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Zoho Application Developer",
+   "co": "UAV Marketplace",
+   "loc": "Pune",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://uavmarketplace.zohorecruit.in/jobs/Careers/159663000004106001",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Process Associate – Order Management (Non-Tech Freshers)",
+   "co": "HCLTech",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4497663496",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Software Engineer",
+   "co": "ACI Worldwide",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Energy Market Analyst (Data)",
+   "co": "Energy Exemplar",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "consult",
+    "data"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/energyexemplarllc/jobs/5437802008",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Engineer – Mechanical (VAVE)",
+   "co": "Eaton",
+   "loc": "Pune",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://eaton.eightfold.ai/careers/job/687240555732?domain=eaton.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Graduate Engineer Trainee – Mechanical",
+   "co": "Technobotix",
+   "loc": "Pune",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://technobotix.zohorecruit.in/jobs/Careers/156159000002115213",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Analyst – Customer Service (Accounts Payable)",
+   "co": "WM",
+   "loc": "Gurugram",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance",
+    "support"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/2356081",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Trainee – Recruitment Coordinator",
+   "co": "Meesho",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Risk & Controls (24 months)",
+   "co": "American Express",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017060",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "CA Intern – Apprentice (12 months)",
+   "co": "HSBC",
+   "loc": "Ahmedabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-03",
+   "last": "",
+   "url": "https://hsbc.eightfold.ai/careers/job/563774612732649?domain=hsbc.com",
    "src": 0,
    "sal": "",
    "batch": "",
