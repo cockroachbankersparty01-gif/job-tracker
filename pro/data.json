@@ -8575,6 +8575,554 @@
    "batch": "",
    "note": "",
    "auto": 1
+  },
+  {
+   "t": "Associate Engineer – Mechanical (ETO)",
+   "co": "Eaton",
+   "loc": "Pune",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://eaton.eightfold.ai/careers/job/687240606583?domain=eaton.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate – Digital Product Management",
+   "co": "American Express",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017238",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "IT Cyber Security Analyst (T2)",
+   "co": "Guidehouse",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "consult",
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/IN---Hyderabad/ITGICIT1---IT-Cyber-Security--India--T2_47028",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Analyst – Transportation",
+   "co": "Lowe's",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/IND-Associate-Analyst_JR-02721696",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Collections Analyst",
+   "co": "Carrier",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    5
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/Building-No-12D-Floor-5-Raheja-Mindspace-Cyberabad-Madhapur-Hyderabad---500081-Telangana-India/Collections---Analyst_30221602",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Audit Associate – Ireland",
+   "co": "KPMG Global Services",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051795",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate 1 – Financial Due Diligence (AMDC)",
+   "co": "KPMG Global Services",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30046097",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Order Management Coordinator",
+   "co": "Nokia",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/42289",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Analyst – Cash Application",
+   "co": "WM",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355777",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Business Development Executive – Gold Loan",
+   "co": "CSB Bank",
+   "loc": "Devanahalli, Karnataka",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSB/job/1134715",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Salesforce Systems Administrator (US Shift)",
+   "co": "Fictiv",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "it",
+    "sales"
+   ],
+   "exp": [
+    0,
+    5
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/fictiv/jobs/8893930002",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Analyst",
+   "co": "RZR Global",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/rzr/jobs/4383242009",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "AI Automation Executive",
+   "co": "Rhydburg Biotech",
+   "loc": "Dehradun",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://rplglobal.zohorecruit.com/jobs/Careers/458372000016079008",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Technician Apprentice (Diploma)",
+   "co": "Wabtec",
+   "loc": "Marhowra, Bihar",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990017214265",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "CA Industrial Trainee – Corporate Finance",
+   "co": "PhonePe",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007419",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate System Engineer (2025 / 2026 batch)",
+   "co": "American Chase",
+   "loc": "Indore",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://americanchase.keka.com/careers/jobdetails/172624",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Trainee – Finance",
+   "co": "Eurofins",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/Eurofins/744000165005869-trainee-finance-",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Backend Operations",
+   "co": "EXL",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/18530",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Team Member – Talent Acquisition",
+   "co": "Adani Group",
+   "loc": "Ahmedabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://eibd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/62458",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Business Development Executive – Gold Loan",
+   "co": "CSB Bank",
+   "loc": "Agra",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSB/job/1137691",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Business Development Executive – Gold Loan",
+   "co": "CSB Bank",
+   "loc": "Razole, Andhra Pradesh",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance",
+    "sales"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-04",
+   "last": "",
+   "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSB/job/1135715",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
   }
  ],
  "calendar": [
