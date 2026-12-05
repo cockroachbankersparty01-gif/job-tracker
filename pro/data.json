@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -9118,6 +9118,262 @@
    "posted": "2026-12-04",
    "last": "",
    "url": "https://iaamcp.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSB/job/1135715",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Testing Analyst 2 (UAT)",
+   "co": "Citi",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://citi.eightfold.ai/careers/job/859039013329?domain=citi.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Operations Support Analyst 1",
+   "co": "Citi",
+   "loc": "Pune",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://citi.eightfold.ai/careers/job/859038979343?domain=citi.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "HR Trainee",
+   "co": "Smiths Detection",
+   "loc": "Pune",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165205799",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Graphic Designer",
+   "co": "Mosaic Wellness",
+   "loc": "Thane",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "design"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://mosaicwellness.keka.com/careers/jobdetails/99119",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Finance & Accounts Associate",
+   "co": "Praper Media",
+   "loc": "Mohali",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://prapermedia.keka.com/careers/jobdetails/83644",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Desktop Support Associate",
+   "co": "HP",
+   "loc": "Pune",
+   "q": [
+    "any",
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it",
+    "support"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Pune-Maharashtra-India/Desktop-Support-Engineer_3165324-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Travel Process (GDS)",
+   "co": "EXL",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/21903",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate 2 – SUT Compliance (Indirect Tax)",
+   "co": "KPMG Global Services",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052549",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Consultant – Financial Due Diligence",
+   "co": "KPMG Global Services",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052620",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Accounts Payable Administrator",
+   "co": "McDermott",
+   "loc": "Chennai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-05",
+   "last": "",
+   "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26004543",
    "src": 0,
    "sal": "",
    "batch": "",
