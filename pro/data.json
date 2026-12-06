@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -9374,6 +9374,83 @@
    "posted": "2026-12-05",
    "last": "",
    "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26004543",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior QA Engineer",
+   "co": "P99soft",
+   "loc": "Hyderabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-06",
+   "last": "",
+   "url": "https://p99soft.keka.com/careers/jobdetails/99241",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Azure Administrator Apprentice (NATS)",
+   "co": "Crowe",
+   "loc": "Hyderabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-06",
+   "last": "",
+   "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/Azure-Administrator-Apprentice_R-52660-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Sales Trainee (3-month internship)",
+   "co": "Sid's Farm",
+   "loc": "Mumbai",
+   "q": [
+    "any",
+    "mba"
+   ],
+   "s": [
+    "sales"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-06",
+   "last": "",
+   "url": "https://sidsfarm.keka.com/careers/jobdetails/149278",
    "src": 0,
    "sal": "",
    "batch": "",
