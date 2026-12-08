@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -9456,38 +9456,164 @@
    "batch": "",
    "note": "",
    "auto": 1
-  }
- ],
- "calendar": [
-  {
-   "t": "Off-campus drive windows close (Amazon, Cisco, Cognizant GenC, EY, KPMG, Salesforce & others)",
-   "type": "deadline",
-   "start": "2026-11-30",
-   "url": "https://joinsaarthi.com/drives/off-campus",
-   "q": [
-    "any"
-   ],
-   "s": [
-    "it"
-   ]
   },
   {
-   "t": "LTTS Graduate Engineering Trainee – applications close",
-   "type": "deadline",
-   "start": "2026-11-30",
-   "url": "https://www.ltts.com/careers",
+   "t": "Intern – FIX Onboarding Electronic Trading Engineer",
+   "co": "BestEx Research",
+   "loc": "Bengaluru",
    "q": [
     "cse",
     "ece",
-    "mech",
-    "civil",
-    "core"
+    "mca"
    ],
    "s": [
-    "core"
-   ]
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-08",
+   "last": "",
+   "url": "https://apply.workable.com/bestex-research/j/8F247F916E/",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Hardware Networking Intern",
+   "co": "Ergode",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-08",
+   "last": "",
+   "url": "https://ergode.keka.com/careers/jobdetails/149292",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "HR Trainee (Internship)",
+   "co": "Sid's Farm",
+   "loc": "Hyderabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-08",
+   "last": "",
+   "url": "https://sidsfarm.keka.com/careers/jobdetails/133794",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Billing Analyst – NetSuite (Order Management)",
+   "co": "Oracle",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "job",
+   "posted": "2026-12-08",
+   "last": "",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352830",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Accounts Payable (P2P)",
+   "co": "EXL",
+   "loc": "Kochi",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "job",
+   "posted": "2026-12-08",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23081",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Analyst – Marketing Operations (FTS, 9 months)",
+   "co": "KPMG Global Services",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "sales"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-08",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052532",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
   }
  ],
+ "calendar": [],
  "calendarTBA": [
   {
    "t": "TCS NQT – next cycle (registration)",
