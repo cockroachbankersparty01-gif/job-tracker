@@ -10833,6 +10833,799 @@
    "batch": "",
    "note": "",
    "auto": 1
+  },
+  {
+   "t": "Apprentice – Software Development",
+   "co": "Oceaneering",
+   "loc": "Chandigarh",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12115",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Support Engineer 1",
+   "co": "Oracle",
+   "loc": "India",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/348997",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Security Managed Services Engineer (L1)",
+   "co": "NTT DATA",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data",
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Chennai-India/Security-Managed-Services-Engineer--L1-_R-153381",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Retail Tech Transformation Intern",
+   "co": "Fynd",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://fynd.keka.com/careers/jobdetails/149599",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Gen AI Designer Intern",
+   "co": "Gameberry Labs",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data",
+    "design"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://gameberry.keka.com/careers/jobdetails/99367",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Assistant Engineer – Highways",
+   "co": "AECOM",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166239364-assistant-engineer-highways",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Assistant Engineer – Highways",
+   "co": "AECOM",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166239839-assistant-engineer-highways",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Engineer I",
+   "co": "Vertiv",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286154",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Maconomy Systems Administrator – Internship",
+   "co": "ICF",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Bangalore-India/Junior-Maconomy-Systems-Administrator--Internship_R2604061",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Data Engineering (2027 batch)",
+   "co": "Lokal",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://apply.workable.com/lokal-app/j/31D229996F/",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Business Analyst 1 – Partner Operations",
+   "co": "Oracle",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349769",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Global Payment Solutions (12-month apprenticeship)",
+   "co": "HSBC",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://hsbc.eightfold.ai/careers/job/563774612794116?domain=hsbc.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice",
+   "co": "American Express",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017347",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Purchasing",
+   "co": "Oceaneering",
+   "loc": "Chandigarh",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/12114",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Young Apprentice – KYC",
+   "co": "Citi",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://citi.eightfold.ai/careers/job/859036757714?domain=citi.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Product Design Intern – Growth & Communication",
+   "co": "Paytm",
+   "loc": "Noida",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "design"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Analyst – Tax",
+   "co": "EXL",
+   "loc": "Karnataka",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23499",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Credit & Collections Analyst 1",
+   "co": "Oracle",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult",
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352901",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate 1 – Tax (HF&PE)",
+   "co": "KPMG Global Services",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052670",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Operations Analyst – ETF & Index Benchmarking",
+   "co": "S&P Global",
+   "loc": "Noida",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Noida-Uttarpradesh/Operations-Analyst--ETF---Index-Benchmarking-Solutions_332600-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Customer Care Executive",
+   "co": "Digitide",
+   "loc": "Hyderabad",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/273892",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Finance Intern",
+   "co": "Eli Lilly",
+   "loc": "Gurugram",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/India-Guragon-Haryana/Finance-Intern_R-116659",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern",
+   "co": "Sabre",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://sabre.wd1.myworkdayjobs.com/confidential/job/Bengaluru-Karnataka-India/Intern_JR109041",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Producer Intern",
+   "co": "Zynga",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6273135004",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Trainee – Analytical Development",
+   "co": "Piramal Pharma Solutions",
+   "loc": "Mumbai",
+   "q": [
+    "pharm",
+    "sci"
+   ],
+   "s": [
+    "health"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://piramalpharma.wd102.myworkdayjobs.com/PIRAMAL_EXTERNAL_CAREERS/job/Rabale-MH/Trainee---Analytical-Development_R00005570",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Safety Associate Trainee",
+   "co": "IQVIA",
+   "loc": "Kolkata",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Kolkata-West-Bengal-India/Safety-Associate-Trainee---FT_R1585003",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Invoice Processing Trainee",
+   "co": "Kimberly-Clark",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL/job/Pune-Kharadi-Hub/Invoice-Processing-Trainee_888610-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Product Intern",
+   "co": "ixigo",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589-product-intern",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Diploma Trainee",
+   "co": "Wabtec",
+   "loc": "Mysuru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990017330276-diploma-trainee",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Banking Advisory New Associate",
+   "co": "Accenture",
+   "loc": "Mumbai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    1
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Banking-Advisory-New-Associate_AIOC-S01678017-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate – Customer Care (Blended)",
+   "co": "Genpact",
+   "loc": "Hyderabad",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---Customer-Care---Blended-5A_JR10040095",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
   }
  ],
  "calendar": [],
