@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -10047,6 +10047,787 @@
    "posted": "2026-12-09",
    "last": "",
    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23341",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Network Support – Voice (Freshers with CCNA)",
+   "co": "HCLTech",
+   "loc": "Noida",
+   "q": [
+    "any",
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it",
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500278392",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Customer Service – Email & Chat (Freshers welcome)",
+   "co": "Praxis Services",
+   "loc": "Gurugram",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4497957833",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Application Developer – Programmer Analyst",
+   "co": "Citi",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "consult",
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://citi.eightfold.ai/careers/job/859038902227?domain=citi.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Manual Testing Analyst (UAT)",
+   "co": "Citi",
+   "loc": "Chennai",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "consult"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://citi.eightfold.ai/careers/job/859039013314?domain=citi.com",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Internal Audit & Risk Intern",
+   "co": "EC-Council",
+   "loc": "Hyderabad",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://eccouncil.keka.com/careers/jobdetails/99448",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Visual Designer Intern",
+   "co": "Puretech Digital",
+   "loc": "Mumbai",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "design"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://puretech.keka.com/careers/jobdetails/173457",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Graphic Design Intern",
+   "co": "Out of the Blue Studios",
+   "loc": "Pune",
+   "q": [
+    "any"
+   ],
+   "s": [
+    "design"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://healthpole.zohorecruit.in/jobs/Careers/197825000001480246",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate Subsea Engineer",
+   "co": "McDermott",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    3
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://edsv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26005502",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Security Managed Services Engineer (L1)",
+   "co": "NTT DATA",
+   "loc": "Kolkata",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data",
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Kolkata-India/Security-Managed-Services-Engineer--L1-_R-153530-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Cross Technology Managed Services Engineer (L1)",
+   "co": "NTT DATA",
+   "loc": "Mangalore",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Mangalore-India/Cross-Technology-Managed-Services-Engineer--L1-_R-152239-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Climate & Infrastructure Advisory (KDNI)",
+   "co": "KPMG Global Services",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/30050918",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Credit & Collections",
+   "co": "MiniMed (Medtronic Diabetes)",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/Pune-Maharashtra-India/Credit---Collections-Clerk-I_R-802363",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Executive – Accounts Receivable",
+   "co": "EXL",
+   "loc": "Bengaluru",
+   "q": [
+    "com",
+    "mba"
+   ],
+   "s": [
+    "finance"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22723",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "HR Operations Executive – Fresher (1-year contract to hire)",
+   "co": "AtkinsRéalis",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/AtkinsRalis---Corporate-Office-Bangalore/HR-Operations-Executive--Fresher--1-Year-Contract-to-Hire_R-166844",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Energy Innovation",
+   "co": "WRI India",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://wri.wd501.myworkdayjobs.com/WRI_India/job/Bangalore-India/Intern-Energy-Innovation_2026-JR100630",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Dev Engineer I – University Talent Acquisition",
+   "co": "Amazon",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Applications Analyst 1 – Java Developer Fresher",
+   "co": "Viavi Solutions",
+   "loc": "Pune",
+   "q": [
+    "com",
+    "cse",
+    "ece",
+    "mba",
+    "mca"
+   ],
+   "s": [
+    "consult",
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Pune-IND/Applications-Analyst-1_260005096",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Developer – Fresher",
+   "co": "Mellow Vault",
+   "loc": "Noida",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://cutshort.io/job/Software-Developer-Fresher-Noida-Mellow-Vault-DCz51CLT",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Associate App Developer – BOBJ",
+   "co": "UPS",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://www.jobs-ups.com/imea/en/job/UPBUPSGLOBALR25046472EXTERNALENIMEA/Associate-App-Developer-BOBJ",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Engineer – Software",
+   "co": "KLA",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Engr--Software_2643217",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Full Stack AI Engineer – Internship",
+   "co": "Uniphore",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data",
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Full-Stack-AI-Engineer--Internship-_JR101257-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "2027 (6-Month) Internship – Software Engineering",
+   "co": "Zebra Technologies",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – QA Engineer, Royal Lounge Casino",
+   "co": "Scopely",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://careers.scopely.com/us/en/job/SZISMNUS5448997008EXTERNALENUS/Intern-QA-Engineer-Royal-Lounge-Casino",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Students / Trainees – Intern",
+   "co": "Harman",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Students-Trainees/33513",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "DevOps Intern – AI Infrastructure",
+   "co": "peopleHum",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data",
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://hris.peoplehum.com/ehire/jobs/peopleHum/f63bbb29-470c-4bd8-a3b9-e3014331ade9",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "(IND) Software Engineer II",
+   "co": "Walmart Global Tech",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Software-Engineer-II_R-2533616/",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Quality Assurance Tech 1",
+   "co": "Amazon",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://www.amazon.jobs/en/jobs/10595858/quality-assurance-tech-1",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "IBM Research / Research Software – Intern",
+   "co": "IBM",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137471",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Software Development Associate",
+   "co": "Labcorp",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://careers.labcorp.com/intern-software-development-associate/job/2638444",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Data Programming",
+   "co": "Labcorp",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-10",
+   "last": "",
+   "url": "https://careers.labcorp.com/intern-data-programming/job/2637605",
    "src": 0,
    "sal": "",
    "batch": "",
