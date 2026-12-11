@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "jobs": [
   {
    "t": "Analyst – Generative AI",
@@ -11621,6 +11621,504 @@
    "posted": "2026-12-10",
    "last": "",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Associate---Customer-Care---Blended-5A_JR10040095",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Product Management Intern – Identity Resilience",
+   "co": "Rubrik",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://job-boards.greenhouse.io/rubrik/jobs/8345283",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Apprentice – Service Engineer",
+   "co": "Eppendorf",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "apprentice",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4466839600",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Tester I",
+   "co": "Gaming Laboratories International (GLI)",
+   "loc": "Noida",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4484930914",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Trainee (2026/2027 batch)",
+   "co": "Atidan Technologies",
+   "loc": "Mumbai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4490705067",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Technical Internship",
+   "co": "Lummus Technology",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4492201728",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Graduate Engineer Trainee",
+   "co": "Jabil",
+   "loc": "Pune",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4498709861",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Embedded Systems Developer – Fresher",
+   "co": "AppleBerry Technologies",
+   "loc": "Trivandrum (on-site)",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4498714682",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "App Developer (Flutter / Android)",
+   "co": "Lane",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4498731589",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Field Testing Engineer",
+   "co": "Lane",
+   "loc": "Bengaluru",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4498734450",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "PHP Developer",
+   "co": "ADA Software Re Engineering Services",
+   "loc": "Kolkata",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4498753357",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Junior Software Engineer – Service Assurance",
+   "co": "Colt Technology Services",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    2,
+    4
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4499338339",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Intern – Manufacturing Engineer (Jan–Jun 2027)",
+   "co": "Rolls-Royce",
+   "loc": "Bengaluru",
+   "q": [
+    "civil",
+    "core",
+    "ece",
+    "mech"
+   ],
+   "s": [
+    "core"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4499697376",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Technical Associate (Oracle)",
+   "co": "BCloud Global Services",
+   "loc": "Gurugram",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500609195",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Application Engineer Intern",
+   "co": "Material Intelligence Lab (M19)",
+   "loc": "Vadodara",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500614156",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software QA Engineer",
+   "co": "AltX Forms",
+   "loc": "Bengaluru",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500671659",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Calibration Engineer Trainee",
+   "co": "Cyrix Healthcare",
+   "loc": "Salem",
+   "q": [
+    "pharm",
+    "sci"
+   ],
+   "s": [
+    "health"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500682561",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Developer (Python Full Stack)",
+   "co": "Hitachi Energy",
+   "loc": "Chennai",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500693971",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Software Engineer – Windows + Devices",
+   "co": "Microsoft",
+   "loc": "Hyderabad",
+   "q": [
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "it"
+   ],
+   "exp": [
+    0,
+    2
+   ],
+   "kind": "job",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://www.linkedin.com/jobs/view/4500838894",
+   "src": 0,
+   "sal": "",
+   "batch": "",
+   "note": "",
+   "auto": 1
+  },
+  {
+   "t": "Product Support Intern",
+   "co": "Convin.ai",
+   "loc": "Bengaluru",
+   "q": [
+    "any",
+    "cse",
+    "ece",
+    "mca"
+   ],
+   "s": [
+    "data",
+    "support"
+   ],
+   "exp": [
+    0,
+    0
+   ],
+   "kind": "intern",
+   "posted": "2026-12-11",
+   "last": "",
+   "url": "https://convin.keka.com/careers/jobdetails/173658",
    "src": 0,
    "sal": "",
    "batch": "",
